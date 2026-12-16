@@ -8,7 +8,11 @@ if(tg)tg.addEventListener('click',()=>{
   const osc=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
   r.dataset.theme=osc?'light':'dark';
   try{localStorage.setItem('tema',r.dataset.theme)}catch(e){}
+  vids();
 });
+function vids(){const dk=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+document.querySelectorAll('video[data-dark]').forEach(v=>{const s=dk?v.dataset.dark:v.dataset.light;if(v.dataset.cur===s)return;const t=v.currentTime,on=!v.paused;v.dataset.cur=s;v.poster=dk?v.dataset.posterDark:v.dataset.posterLight;v.src=s;if(t)v.addEventListener('loadedmetadata',()=>{v.currentTime=t;if(on)v.play().catch(()=>{})},{once:true})})}
+vids();try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',vids)}catch(e){}
 const mb=document.getElementById('menu'),nav=document.getElementById('nav');
 if(mb)mb.addEventListener('click',()=>{const a=nav.classList.toggle('abierto');mb.setAttribute('aria-expanded',a)});
 const hero=document.querySelector('[data-hero]'),fija=document.getElementById('fija');
