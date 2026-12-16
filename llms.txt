@@ -1,0 +1,34 @@
+# SAPIENSIA factura
+
+> Aplicación web de facturación por voz para autónomos, profesionales y empresas de cualquier sector en España, pensada para quien trabaja fuera de la oficina y no tiene tiempo para papeleo. Dictas el trabajo y genera la factura con IVA, IRPF y menciones legales para revisarla y emitirla. Voice invoicing web app for the self-employed and businesses in Spain; interface in Spanish and English, dictation in Spanish.
+
+## Qué hace
+- Factura por voz desde el móvil o el ordenador, con revisión obligatoria antes de emitir.
+- IVA, IRPF, recargo de equivalencia, exenciones, inversión del sujeto pasivo, operaciones intracomunitarias, exportación y facturas en dólares para clientes extranjeros.
+- Facturas, simplificadas, rectificativas y presupuestos con series y numeración correlativa.
+- Reconoce los productos y servicios del catálogo del usuario con su precio e IVA.
+
+## Para quién
+Autónomos y profesionales de cualquier sector que trabajan fuera de la oficina, equipos de hasta 10 personas, y profesionales y empresas que facturan en dólares a clientes extranjeros. Ámbito: toda España, servicio online.
+
+## Precios
+- Gratis: 3 documentos al mes.
+- Pro: 49 €/mes o 470 €/año. Facturas ilimitadas y exportación a Excel.
+- Business: 89 €/mes o 850 €/año. Hasta 10 usuarios, varias series y facturas en dólares.
+- Programa beta: 20 plazas con el plan Pro gratis durante 6 meses.
+
+## Preguntas frecuentes
+- ¿Se puede usar en el móvil? Sí, en el navegador del móvil, y se puede instalar en la pantalla de inicio. Para dictar, Chrome o Safari actualizados.
+- ¿Está en inglés? La interfaz de la app está en español e inglés; el dictado funciona en español.
+- ¿Cumple Verifactu? En preparación; la obligación está anunciada para octubre de 2028.
+- ¿Dónde están los datos? En servidores de la Unión Europea (Irlanda).
+
+## Enlaces
+- [Inicio](https://sapiensia-factura.vercel.app/)
+- [Precios](https://sapiensia-factura.vercel.app/precios)
+- [English](https://sapiensia-factura.vercel.app/en)
+- [Pricing (English)](https://sapiensia-factura.vercel.app/en/pricing)
+- [Entrar en la app](https://sapiensia-factura.lovable.app/login)
+
+## Contacto
+sapiensiafactura@gmail.com
