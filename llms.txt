@@ -1,6 +1,6 @@
 # SAPIENSIA factura
 
-> Aplicación web de facturación por voz para autónomos, profesionales y empresas de cualquier sector en España, pensada para quien trabaja fuera de la oficina y no tiene tiempo para papeleo. Dictas el trabajo y genera la factura con IVA, IRPF y menciones legales para revisarla y emitirla. Voice invoicing web app for the self-employed and businesses in Spain; interface in Spanish and English, dictation in Spanish.
+> Aplicación web de facturación por voz para autónomos, profesionales, empresas y gestorías de cualquier sector en España, pensada para quien trabaja fuera de la oficina y no tiene tiempo para papeleo. Dictas el trabajo y genera la factura con IVA, IRPF y menciones legales para revisarla y emitirla. Voice invoicing web app for the self-employed and businesses in Spain; interface in Spanish and English, dictation in Spanish.
 
 ## Qué hace
 - Factura por voz desde el móvil o el ordenador, con revisión obligatoria antes de emitir.
@@ -9,7 +9,7 @@
 - Reconoce los productos y servicios del catálogo del usuario con su precio e IVA.
 
 ## Para quién
-Autónomos y profesionales de cualquier sector que trabajan fuera de la oficina, equipos de hasta 10 personas, y profesionales y empresas que facturan en dólares a clientes extranjeros. Ámbito: toda España, servicio online.
+Autónomos y profesionales de cualquier sector que trabajan fuera de la oficina, empresas y equipos de hasta 10 personas, gestorías y asesorías, y profesionales y empresas que facturan en dólares a clientes extranjeros. Ámbito: toda España, servicio online.
 
 ## Precios
 - Gratis: 3 documentos al mes.
@@ -20,6 +20,7 @@ Autónomos y profesionales de cualquier sector que trabajan fuera de la oficina,
 ## Preguntas frecuentes
 - ¿Se puede usar en el móvil? Sí, en el navegador del móvil, y se puede instalar en la pantalla de inicio. Para dictar, Chrome o Safari actualizados.
 - ¿Está en inglés? La interfaz de la app está en español e inglés; el dictado funciona en español.
+- ¿Las facturas tienen ya validez fiscal? No: durante la beta se generan en un entorno de pruebas, pendientes de validación.
 - ¿Cumple Verifactu? En preparación; la obligación está anunciada para octubre de 2028.
 - ¿Dónde están los datos? En servidores de la Unión Europea (Irlanda).
 
